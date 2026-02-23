@@ -1,0 +1,129 @@
+/* =========================================
+   Q Hookah Lounge — Layout System
+   ========================================= */
+
+@import url("./variables.css");
+
+/* ================= CONTAINER ================= */
+
+.container {
+  width: 100%;
+  margin-inline: auto;
+  padding-inline: var(--space-400);
+}
+
+/* Responsive container widths */
+
+@media (min-width: 480px) {
+  .container {
+    max-width: 540px;
+  }
+}
+
+@media (min-width: 768px) {
+  .container {
+    max-width: 720px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container {
+    max-width: 960px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .container {
+    max-width: 1140px;
+  }
+}
+
+/* ================= SECTIONS ================= */
+
+.section {
+  padding-block: var(--space-700);
+}
+
+@media (min-width: 768px) {
+  .section {
+    padding-block: var(--space-800);
+  }
+}
+
+/* ================= GRID SYSTEM ================= */
+
+.grid {
+  display: grid;
+  gap: var(--space-400);
+}
+
+/* Default mobile (1 column) */
+.grid-cols-1 {
+  grid-template-columns: repeat(1, 1fr);
+}
+
+/* Tablet */
+@media (min-width: 768px) {
+  .md-grid-cols-2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .md-grid-cols-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .md-grid-cols-4 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+  .lg-grid-cols-2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .lg-grid-cols-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .lg-grid-cols-4 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .lg-grid-cols-5 {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+
+/* ================= FLEX UTILITIES ================= */
+
+.flex {
+  display: flex;
+}
+
+.flex-col {
+  flex-direction: column;
+}
+
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* ================= FULL WIDTH SECTIONS ================= */
+
+.full-width {
+  width: 100%;
+}
+
+.full-height {
+  min-height: 100vh;
+}

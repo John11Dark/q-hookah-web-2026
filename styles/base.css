@@ -1,0 +1,125 @@
+/* =========================================
+   Q Hookah Lounge — Base Styles
+   ========================================= */
+
+@import url("./variables.css");
+
+/* ========== RESET ========== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+  font-family: var(--font-secondary);
+  font-size: var(--font-size-300);
+  line-height: var(--line-height-normal);
+}
+
+/* Remove default list styling */
+ul,
+ol {
+  list-style: none;
+}
+
+/* Remove default anchor styling */
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: var(--transition-300);
+}
+
+/* Improve image behavior */
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* Form elements inherit font */
+input,
+button,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+/* Buttons reset */
+button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* Selection styling */
+::selection {
+  background: var(--color-primary);
+  color: #000;
+}
+
+/* ========== TYPOGRAPHY ========== */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-primary);
+  line-height: var(--line-height-tight);
+  color: var(--color-text-primary);
+}
+
+h1 {
+  font-size: var(--font-size-900);
+}
+h2 {
+  font-size: var(--font-size-800);
+}
+h3 {
+  font-size: var(--font-size-700);
+}
+h4 {
+  font-size: var(--font-size-600);
+}
+h5 {
+  font-size: var(--font-size-500);
+}
+h6 {
+  font-size: var(--font-size-400);
+}
+
+p {
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-400);
+}
+
+/* Accessibility helper */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
